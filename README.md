@@ -1,2 +1,5 @@
-# codeaibc-laibagulzar-gulaib-premium
-gulaib-premium by laiba gulzar
+# gulaib-premium
+
+Built by **laiba gulzar** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/laibagulzar/gulaib-premium/
